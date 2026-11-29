@@ -297,7 +297,7 @@
         {
           "editorMode": "code",
           "expr": "container_memory_working_set_bytes{name=\"quickpizza\"}",
-          "legendFormat": "{{Em uso}}",
+          "legendFormat": "Em uso",
           "range": true,
           "refId": "A",
           "datasource": {

@@ -3,3 +3,4 @@ apache-jmeter-*/
 *.tgz
 jmeter/results.jtl
 jmeter/report/
+jmeter.log
