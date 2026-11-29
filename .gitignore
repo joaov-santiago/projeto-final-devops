@@ -1,0 +1,5 @@
+.env
+apache-jmeter-*/
+*.tgz
+jmeter/results.jtl
+jmeter/report/
